@@ -1,0 +1,47 @@
+{
+  "kuwo": {
+    "code": 200,
+    "msg": "成功",
+    "platform": "kuwo",
+    "data": {
+      "song_id": "148411214",
+      "title": "我们的纪念",
+      "artist": "李雅微",
+      "album": "放羊的星星 电视剧原声带",
+      "pic": "https://img2.kuwo.cn/star/albumcover/200/15/92/4184477023.jpg",
+      "music_url": "https://er-sycdn.kuwo.cn/mp3/148411214.mp3",
+      "lyrics": "[00:00.00]我们的纪念 - 李雅微\n[00:05.00]词：李雅微\n[00:10.00]曲：李雅微\n[00:15.00]数不清的泪\n[00:20.00]我又哭了好几回"
+    }
+  },
+  "netease": {
+    "code": 200,
+    "msg": "成功",
+    "platform": "163music",
+    "data": {
+      "song_id": "525238891",
+      "title": "我们的纪念",
+      "artist": "李雅微",
+      "album": "放羊的星星 电视剧原声带",
+      "pic": "https://p1.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+      "music_url": "https://music.126.net/song.mp3",
+      "lyrics": "[00:00.00]我们的纪念 - 李雅微\n[00:05.00]词：李雅微\n[00:10.00]曲：李雅微\n[00:15.00]数不清的泪\n[00:20.00]我又哭了好几回"
+    }
+  },
+  "qishui": {
+    "code": 200,
+    "msg": "success",
+    "platform": "qishui",
+    "data": {
+      "song_id": "12345678",
+      "title": "我們的紀念",
+      "artist": "李雅微",
+      "album": "放羊的星星 電視劇原聲帶",
+      "pic": "https://picsum.photos/200",
+      "music_url": "https://test.com/music.mp3",
+      "lyrics": "[00:00.00]我們的紀念 - 李雅微\n[00:05.00]詞：李雅微\n[00:10.00]曲：李雅微\n[00:15.00]數不清的淚\n[00:20.00]我又哭了好幾回",
+      "url": "https://test.com/music.mp3",
+      "albumname": "放羊的星星 電視劇原聲帶",
+      "artistsname": "李雅微"
+    }
+  }
+}
